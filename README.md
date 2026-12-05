@@ -31,7 +31,7 @@ Supports:
  - Deeplinking to Screens, Modals and Windows 
  - DynamicType
 
-More is planned, see [TODO-2 to TODO-4](docs/todo/todos.md).
+Keyboard navigation, accessibility and sidebar reordering are planned.
 
 
 ## Requirements
@@ -136,10 +136,10 @@ Supporting a mix of .sheet() and .fullScreenCover() causes some animation issues
 
 Decision: Not supporting .fullScreenCover() for now. Modal presentation uses .sheet().
 
-A full screen cover as presentation style is planned, see [TODO-5](docs/todo/todos.md).
+A full screen cover as presentation style is planned, see [full-screen-cover](docs/todo/full-screen-cover/).
 
 ### macOS: TabView with .sidebarAdaptable does not maintain state of tab / sidebar item.
-Decision: Did not find a way to maintain the navigation state, not worth it at the moment. Reconsider in [TODO-6](docs/todo/todos.md).
+Decision: Did not find a way to maintain the navigation state, not worth it at the moment. Reconsider in [macos-tab-state](docs/todo/macos-tab-state/).
 
 ### AppDestinations + Navigator: Navigator actions via Environment do not support a generic constraint to a Destination type.
 Decision: Implementation is possible, but causes a lot of boilerplate and redundancy. Left it out for now to encourage using different Destination enums for Features.
