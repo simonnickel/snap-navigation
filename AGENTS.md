@@ -1,4 +1,5 @@
-@../snap/agents/AGENTS-shared.md
+@.snap/AGENTS-global.md
+@.snap/AGENTS-suite.md
 
 # SnapNavigation
 
