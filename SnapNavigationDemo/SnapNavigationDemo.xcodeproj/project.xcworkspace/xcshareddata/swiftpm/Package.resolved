@@ -1,5 +1,5 @@
 {
-  "originHash" : "b3438e8f3a9b95924eb89d0dd4c7e81a3a95fb748ebecf5aaab7807b575660f7",
+  "originHash" : "465ba81eb42e3005d6c34b9520b6950764e57ed382d1bd09aae4be6685574a9d",
   "pins" : [
     {
       "identity" : "snap-foundation",
@@ -7,7 +7,7 @@
       "location" : "https://github.com/simonnickel/snap-foundation.git",
       "state" : {
         "branch" : "main",
-        "revision" : "0b17c1a2b91dfd4a732f123778f63cc9aa398b8e"
+        "revision" : "cbe7102bda32011279fa459a7b726ae31e8aff6e"
       }
     }
   ],
